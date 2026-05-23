@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zainal Maji'u Syaikhul Anwar — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Starfield Canvas -->
+  <canvas id="starfield"></canvas>
+
+  <!-- Floating Planets -->
+  <div class="planet planet-1"></div>
+  <div class="planet planet-2"></div>
+  <div class="planet planet-3"></div>
+  <div class="nebula nebula-1"></div>
+  <div class="nebula nebula-2"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Zainal<em>Anwar</em></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Let's Connect</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero" class="mob-link">Home</a>
+      <a href="#about" class="mob-link">About</a>
+      <a href="#skills" class="mob-link">Skills</a>
+      <a href="#projects" class="mob-link">Projects</a>
+      <a href="#contact" class="mob-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Available for Work
+      </div>
+      <h1 class="hero-title reveal">
+        <span class="title-line">Zainal Maji'u</span>
+        <span class="title-line italic">Syaikhul Anwar</span>
+        <span class="title-line">Teknik Informatika '24</span>
+      </h1>
+      <p class="hero-desc reveal">
+        Saya adalah seorang <strong>UI/UX Designer</strong> &amp; <strong>Mahasiswa Teknik Informatika</strong> yang
+        bersemangat menciptakan pengalaman digital yang intuitif dan memukau.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#about" class="btn-ghost">About Me</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <span class="stat-num">2024</span>
+          <span class="stat-label">Angkatan</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">S1</span>
+          <span class="stat-label">Jenjang Studi</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">IF</span>
+          <span class="stat-label">Teknik Informatika</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit-system">
+        <div class="orbit orbit-1">
+          <div class="orbit-planet p-react">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+          </div>
+        </div>
+        <div class="orbit orbit-2">
+          <div class="orbit-planet p-node">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node" />
+          </div>
+        </div>
+        <div class="orbit orbit-3">
+          <div class="orbit-planet p-figma">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" />
+          </div>
+        </div>
+        <div class="core-planet">
+          <div class="core-inner">
+            <span>ME</span>
+          </div>
+          <div class="core-ring"></div>
+          <div class="core-ring ring-2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-image-wrap reveal">
+          <div class="about-img-frame">
+            <div class="about-img-placeholder">
+              <!-- Planet & teks hanya tampil sebagai fallback jika foto belum dipasang -->
+              <div class="img-inner-planet"></div>
+              <span>Zainal Anwar</span>
+            </div>
+            <div class="img-decoration dec-1"></div>
+            <div class="img-decoration dec-2"></div>
+          </div>
+          <div class="about-chips">
+            <span class="chip">🎨 UI/UX Designer</span>
+            <span class="chip">📅 Angkatan 2024</span>
+            <span class="chip">🌍 Remote Ready</span>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <div class="section-label">✦ About Me</div>
+          <h2 class="section-title">Halo, Saya<br /><em>Zainal Maji'u Syaikhul Anwar</em></h2>
+          <p>
+            Mahasiswa S1 Teknik Informatika angkatan 2024 yang bersemangat di dunia teknologi. Saya percaya bahwa logika pemrograman dan kreativitas desain bisa berpadu menjadi pengalaman digital yang luar biasa.
+          </p>
+          <p>
+            Perjalanan saya di dunia informatika dimulai dengan rasa penasaran yang besar terhadap cara kerja teknologi. Kini saya terus mengasah keahlian untuk membangun solusi yang tidak hanya berfungsi—tetapi juga menginspirasi.
+          </p>
+          <div class="about-achievements">
+            <div class="ach-item">
+              <span class="ach-icon">🎓</span>
+              <div>
+                <strong>S1 Teknik Informatika</strong>
+                <span>Angkatan 2024 · Aktif</span>
+              </div>
+            </div>
+            <div class="ach-item">
+              <span class="ach-icon">🎨</span>
+              <div>
+                <strong>UI/UX Design</strong>
+                <span>Figma · Prototyping · Research</span>
+              </div>
+            </div>
+            <div class="ach-item">
+              <span class="ach-icon">🚀</span>
+              <div>
+                <strong>Semangat Belajar</strong>
+                <span>Selalu berkembang & berinovasi</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary" style="margin-top:2rem; display:inline-flex;">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <div class="section-label">✦ My Arsenal</div>
+        <h2 class="section-title">Skills &amp; Keterampilan</h2>
+        <p class="section-sub">Kemampuan desain dan riset yang saya kuasai sebagai UI/UX Designer</p>
+      </div>
+
+      <div class="skills-tabs reveal">
+        <button class="tab-btn active" data-tab="design">UI Design</button>
+        <button class="tab-btn" data-tab="ux">UX Research</button>
+        <button class="tab-btn" data-tab="tools">Tools</button>
+      </div>
+
+      <!-- ── TAB: UI DESIGN ── -->
+      <div class="skills-panel active" id="tab-design">
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" /></div>
+            <div class="skill-info">
+              <span class="skill-name">Figma</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="90"></div></div>
+              <span class="skill-pct">90%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#FF61F6"/>
+                <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="13" font-weight="700" fill="white" font-family="sans-serif">Ai</text>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">Adobe Illustrator</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div>
+              <span class="skill-pct">80%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#001E36"/>
+                <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="13" font-weight="700" fill="#31A8FF" font-family="sans-serif">Ps</text>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">Adobe Photoshop</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="78"></div></div>
+              <span class="skill-pct">78%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" /></div>
+            <div class="skill-info">
+              <span class="skill-name">Desain Responsif</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="85"></div></div>
+              <span class="skill-pct">85%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#0D0D0D"/>
+                <circle cx="24" cy="24" r="10" stroke="#A259FF" stroke-width="3"/>
+                <circle cx="24" cy="24" r="3" fill="#A259FF"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">Design System</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="82"></div></div>
+              <span class="skill-pct">82%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#1E1E2E"/>
+                <rect x="10" y="14" width="28" height="4" rx="2" fill="#87CEEB"/>
+                <rect x="10" y="22" width="20" height="4" rx="2" fill="#00e5ff" opacity="0.7"/>
+                <rect x="10" y="30" width="24" height="4" rx="2" fill="#87CEEB" opacity="0.5"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">Wireframing</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="88"></div></div>
+              <span class="skill-pct">88%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── TAB: UX RESEARCH ── -->
+      <div class="skills-panel" id="tab-ux">
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#0d1f42"/>
+                <circle cx="22" cy="22" r="9" stroke="#00e5ff" stroke-width="2.5"/>
+                <line x1="28" y1="28" x2="38" y2="38" stroke="#87CEEB" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">User Research</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="85"></div></div>
+              <span class="skill-pct">85%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#0d1f42"/>
+                <rect x="10" y="10" width="12" height="12" rx="3" fill="#87CEEB"/>
+                <rect x="26" y="10" width="12" height="12" rx="3" fill="#00e5ff" opacity="0.6"/>
+                <rect x="10" y="26" width="12" height="12" rx="3" fill="#00e5ff" opacity="0.6"/>
+                <rect x="26" y="26" width="12" height="12" rx="3" fill="#87CEEB"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">Usability Testing</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div>
+              <span class="skill-pct">80%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#0d1f42"/>
+                <path d="M14 34 Q24 14 34 34" stroke="#00e5ff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <circle cx="14" cy="34" r="3" fill="#87CEEB"/>
+                <circle cx="24" cy="20" r="3" fill="#87CEEB"/>
+                <circle cx="34" cy="34" r="3" fill="#87CEEB"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">User Journey Mapping</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="83"></div></div>
+              <span class="skill-pct">83%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#0d1f42"/>
+                <rect x="9" y="13" width="30" height="22" rx="3" stroke="#87CEEB" stroke-width="2"/>
+                <rect x="14" y="18" width="8" height="8" rx="2" fill="#00e5ff" opacity="0.7"/>
+                <rect x="26" y="18" width="8" height="3" rx="1" fill="#87CEEB" opacity="0.5"/>
+                <rect x="26" y="24" width="5" height="2" rx="1" fill="#87CEEB" opacity="0.4"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">Prototyping</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="88"></div></div>
+              <span class="skill-pct">88%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#0d1f42"/>
+                <circle cx="16" cy="24" r="6" stroke="#87CEEB" stroke-width="2"/>
+                <circle cx="32" cy="24" r="6" stroke="#00e5ff" stroke-width="2"/>
+                <path d="M22 20 Q24 18 26 20 Q24 30 22 28 Q24 30 26 28" fill="#87CEEB" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">Information Architecture</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="78"></div></div>
+              <span class="skill-pct">78%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#0d1f42"/>
+                <rect x="10" y="30" width="6" height="10" rx="2" fill="#87CEEB"/>
+                <rect x="21" y="22" width="6" height="18" rx="2" fill="#00e5ff"/>
+                <rect x="32" y="16" width="6" height="24" rx="2" fill="#87CEEB" opacity="0.7"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">A/B Testing</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="75"></div></div>
+              <span class="skill-pct">75%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── TAB: TOOLS ── -->
+      <div class="skills-panel" id="tab-tools">
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" /></div>
+            <div class="skill-info">
+              <span class="skill-name">Figma</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="90"></div></div>
+              <span class="skill-pct">90%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#FF7262"/>
+                <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="11" font-weight="800" fill="white" font-family="sans-serif">XD</text>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">Adobe XD</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="75"></div></div>
+              <span class="skill-pct">75%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#0ACF83"/>
+                <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="10" font-weight="800" fill="white" font-family="sans-serif">Fn</text>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">FigJam</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="85"></div></div>
+              <span class="skill-pct">85%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#1565C0"/>
+                <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="10" font-weight="800" fill="white" font-family="sans-serif">Maze</text>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">Maze (Testing)</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="70"></div></div>
+              <span class="skill-pct">70%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" /></div>
+            <div class="skill-info">
+              <span class="skill-name">HTML / CSS Dasar</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div>
+              <span class="skill-pct">80%</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                <rect width="48" height="48" rx="8" fill="#00B37E"/>
+                <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="9" font-weight="800" fill="white" font-family="sans-serif">Notion</text>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <span class="skill-name">Notion</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="88"></div></div>
+              <span class="skill-pct">88%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <div class="section-label">✦ My Work</div>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-sub">Koleksi karya terbaik yang telah saya bangun dengan penuh dedikasi</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured reveal">
+          <div class="project-thumb">
+            <div class="project-mockup mockup-1">
+              <div class="mock-bar"></div>
+              <div class="mock-content">
+                <div class="mock-line l1"></div>
+                <div class="mock-line l2"></div>
+                <div class="mock-block"></div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="proj-link">Live Demo →</a>
+              <a href="#" class="proj-link">GitHub →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+            </div>
+            <h3 class="project-title">E-Commerce Platform</h3>
+            <p class="project-desc">Platform belanja online lengkap dengan fitur autentikasi, keranjang belanja, payment gateway, dan dashboard admin yang responsif.</p>
+            <div class="project-meta">
+              <span>🕐 2024</span>
+              <span>⭐ Featured</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-thumb">
+            <div class="project-mockup mockup-2">
+              <div class="mock-bar"></div>
+              <div class="mock-content">
+                <div class="mock-circle"></div>
+                <div class="mock-line l1"></div>
+                <div class="mock-line l2"></div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="proj-link">Live Demo →</a>
+              <a href="#" class="proj-link">GitHub →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">AI/ML</span>
+            </div>
+            <h3 class="project-title">AI Chat Assistant</h3>
+            <p class="project-desc">Chatbot berbasis AI yang dapat menjawab pertanyaan seputar akademik dengan akurasi tinggi menggunakan model NLP terkini.</p>
+            <div class="project-meta">
+              <span>🕐 2023</span>
+              <span>🏆 Award Winner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-thumb">
+            <div class="project-mockup mockup-3">
+              <div class="mock-bar"></div>
+              <div class="mock-content">
+                <div class="mock-grid">
+                  <div class="mg-item"></div>
+                  <div class="mg-item"></div>
+                  <div class="mg-item"></div>
+                  <div class="mg-item"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="proj-link">Live Demo →</a>
+              <a href="#" class="proj-link">GitHub →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">React Native</span>
+              <span class="tag">Firebase</span>
+            </div>
+            <h3 class="project-title">Task Management App</h3>
+            <p class="project-desc">Aplikasi mobile untuk manajemen tugas tim dengan fitur real-time collaboration, notifikasi, dan laporan produktivitas.</p>
+            <div class="project-meta">
+              <span>🕐 2023</span>
+              <span>📱 Mobile App</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-thumb">
+            <div class="project-mockup mockup-4">
+              <div class="mock-bar"></div>
+              <div class="mock-content">
+                <div class="mock-chart">
+                  <div class="mc-bar" style="height:60%"></div>
+                  <div class="mc-bar" style="height:80%"></div>
+                  <div class="mc-bar" style="height:50%"></div>
+                  <div class="mc-bar" style="height:90%"></div>
+                  <div class="mc-bar" style="height:70%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="proj-link">Live Demo →</a>
+              <a href="#" class="proj-link">GitHub →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Vue.js</span>
+              <span class="tag">D3.js</span>
+              <span class="tag">REST API</span>
+            </div>
+            <h3 class="project-title">Data Dashboard</h3>
+            <p class="project-desc">Dashboard analitik interaktif untuk memvisualisasikan data bisnis dengan grafik dinamis dan filter real-time.</p>
+            <div class="project-meta">
+              <span>🕐 2022</span>
+              <span>📊 Analytics</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="projects-more reveal">
+        <a href="https://github.com" target="_blank" class="btn-ghost">View All on GitHub →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact">
+    <div class="section-container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="section-label">✦ Get In Touch</div>
+          <h2 class="section-title">Mari Berkolaborasi<br /><em>Bersama</em></h2>
+          <p>Punya proyek menarik atau ingin berdiskusi tentang peluang kerja sama? Saya selalu terbuka untuk ide-ide baru yang menantang.</p>
+          <div class="contact-links">
+            <a href="mailto:email@anda.com" class="contact-link">
+              <span class="cl-icon">✉</span>
+              <div>
+                <strong>Email</strong>
+                <span>email@anda.com</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="contact-link">
+              <span class="cl-icon">in</span>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>linkedin.com/in/namakamu</span>
+              </div>
+            </a>
+            <a href="https://github.com" target="_blank" class="contact-link">
+              <span class="cl-icon">⌥</span>
+              <div>
+                <strong>GitHub</strong>
+                <span>github.com/namakamu</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Nama</label>
+                <input type="text" id="fname" name="name" placeholder="Nama Anda" required />
+              </div>
+              <div class="form-group">
+                <label for="femail">Email</label>
+                <input type="email" id="femail" name="email" placeholder="email@anda.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="fsubject">Subjek</label>
+              <input type="text" id="fsubject" name="subject" placeholder="Topik pesan Anda" required />
+            </div>
+            <div class="form-group">
+              <label for="fmessage">Pesan</label>
+              <textarea id="fmessage" name="message" rows="5" placeholder="Ceritakan proyek atau ide Anda..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary submit-btn">
+              <span class="btn-text">Kirim Pesan</span>
+              <span class="btn-icon">→</span>
+            </button>
+            <div class="form-success" id="formSuccess">
+              ✦ Pesan berhasil terkirim! Saya akan segera membalas.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">Zainal<em>Anwar</em></span>
+        </a>
+        <p>Crafting digital experiences beyond the stars.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="GitHub">⌥</a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+          <a href="#" class="social-btn" aria-label="Twitter">✗</a>
+          <a href="#" class="social-btn" aria-label="Instagram">◎</a>
+        </div>
+      </div>
+      <div class="footer-nav">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Zainal Maji'u Syaikhul Anwar. All rights reserved.</span>
+        <span>Made with ✦ &amp; ☕</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
